@@ -1,0 +1,703 @@
+{
+ "id": "soma-pastas",
+ "nombre": "SOMA Pastas",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491170663325",
+ "instagram": "estoessoma.pasta",
+ "prefijoPedido": "SOMA",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo-soma.svg",
+  "logoPanel": "img/logo-soma-claro.svg",
+  "favicon": "img/favicon.svg",
+  "colores": {
+   "fondo": "#FFC3B2",
+   "superficie": "#FFF7F0",
+   "texto": "#3B1210",
+   "primario": "#A9161C",
+   "acento": "#F2B705",
+   "borde": "#F0C2B3"
+  },
+  "fuentes": {
+   "titulos": "Rozha, Georgia, serif",
+   "texto": "Karla, system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "pildora",
+   "sombra": "suave",
+   "borde": "2px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": true,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [],
+  "mar": [],
+  "mie": [
+   [
+    "12:00",
+    "16:00"
+   ],
+   [
+    "20:00",
+    "00:00"
+   ]
+  ],
+  "jue": [
+   [
+    "12:00",
+    "16:00"
+   ],
+   [
+    "20:00",
+    "00:00"
+   ]
+  ],
+  "vie": [
+   [
+    "12:00",
+    "16:00"
+   ],
+   [
+    "20:00",
+    "00:00"
+   ]
+  ],
+  "sab": [
+   [
+    "12:00",
+    "16:00"
+   ],
+   [
+    "20:00",
+    "00:00"
+   ]
+  ],
+  "dom": [
+   [
+    "12:00",
+    "16:00"
+   ]
+  ]
+ },
+ "reservas": {
+  "intervaloMin": 30,
+  "duracionMin": 90,
+  "capacidad": 30,
+  "maxPersonas": 8,
+  "anticipacionMin": 60,
+  "diasAdelante": 21,
+  "ultimoTurnoMin": 60,
+  "cerrados": []
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp",
+   "mercadopago"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "minimo": 0
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "rellenas",
+    "nombre": "Mostrador · Pastas rellenas"
+   },
+   {
+    "id": "simples",
+    "nombre": "Mostrador · Pastas simples"
+   },
+   {
+    "id": "salsas",
+    "nombre": "Mostrador · Salsas para llevar"
+   },
+   {
+    "id": "lasagnas",
+    "nombre": "Mostrador · Lasagnas y canelones"
+   },
+   {
+    "id": "postres-llevar",
+    "nombre": "Mostrador · Postres para llevar"
+   },
+   {
+    "id": "t-entradas",
+    "nombre": "Para empezar"
+   },
+   {
+    "id": "t-pastas",
+    "nombre": "Pastas"
+   },
+   {
+    "id": "t-jueves",
+    "nombre": "Especial de jueves"
+   },
+   {
+    "id": "t-compartir",
+    "nombre": "Fuentes para compartir"
+   },
+   {
+    "id": "t-menus",
+    "nombre": "Menús"
+   },
+   {
+    "id": "t-postres",
+    "nombre": "Postres"
+   },
+   {
+    "id": "b-vinos",
+    "nombre": "Vinos"
+   },
+   {
+    "id": "b-copa",
+    "nombre": "Vino por copa"
+   },
+   {
+    "id": "b-cervezas",
+    "nombre": "Cervezas"
+   },
+   {
+    "id": "b-kombuchas",
+    "nombre": "Kombuchas EYWA"
+   },
+   {
+    "id": "b-aguas",
+    "nombre": "Aguas y gaseosas"
+   }
+  ],
+  "productos": [
+   {
+    "id": "agnolotti",
+    "categoria": "rellenas",
+    "nombre": "Agnolotti",
+    "descripcion": "de osobuco · 200 g",
+    "precio": 9500,
+    "foto": "img/pasta-agnolotti.webp"
+   },
+   {
+    "id": "cappelletti",
+    "categoria": "rellenas",
+    "nombre": "Cappelletti",
+    "descripcion": "de pollo y kale · 200 g",
+    "precio": 9500,
+    "foto": "img/pasta-cappelletti.webp"
+   },
+   {
+    "id": "fagottini",
+    "categoria": "rellenas",
+    "nombre": "Fagottini",
+    "descripcion": "de papa, ricotta y cebolla caramelizada · 200 g",
+    "precio": 9500,
+    "foto": "img/pasta-fagottini.webp"
+   },
+   {
+    "id": "culurgiones",
+    "categoria": "rellenas",
+    "nombre": "Culurgiones",
+    "descripcion": "de ricotta y hierbas frescas · 200 g",
+    "precio": 9500,
+    "foto": "img/pasta-culurgiones.webp"
+   },
+   {
+    "id": "florentinos",
+    "categoria": "rellenas",
+    "nombre": "Florentinos",
+    "descripcion": "de batata boniato · 200 g",
+    "precio": 9500,
+    "foto": "img/pasta-florentinos.webp"
+   },
+   {
+    "id": "mezzelune",
+    "categoria": "rellenas",
+    "nombre": "Mezzelune",
+    "descripcion": "de coliflor y parmesano · 200 g",
+    "precio": 9500,
+    "foto": "img/pasta-mezzelune.webp"
+   },
+   {
+    "id": "bigoli",
+    "categoria": "simples",
+    "nombre": "Bigoli",
+    "descripcion": "largos, gruesos y rústicos · 150 g",
+    "precio": 6500,
+    "foto": "img/pasta-bigoli.webp"
+   },
+   {
+    "id": "fettuccine",
+    "categoria": "simples",
+    "nombre": "Fettuccine",
+    "descripcion": "planos y suaves · 150 g",
+    "precio": 6500,
+    "foto": "img/pasta-fettuccine.webp"
+   },
+   {
+    "id": "gnocchetti",
+    "categoria": "simples",
+    "nombre": "Gnocchetti sardi",
+    "descripcion": "cortos, con forma de caracol · 150 g",
+    "precio": 6500,
+    "foto": "img/pasta-gnocchetti.webp"
+   },
+   {
+    "id": "linguine",
+    "categoria": "simples",
+    "nombre": "Linguine",
+    "descripcion": "largos y finitos · 150 g",
+    "precio": 6500,
+    "foto": "img/pasta-linguine.webp"
+   },
+   {
+    "id": "pappardelle",
+    "categoria": "simples",
+    "nombre": "Pappardelle",
+    "descripcion": "cintas anchas, con o sin chile · 150 g",
+    "precio": 6500,
+    "foto": "img/pasta-pappardelle.webp"
+   },
+   {
+    "id": "reginette",
+    "categoria": "simples",
+    "nombre": "Reginette",
+    "descripcion": "largo medio, delicada y ondulada · 150 g",
+    "precio": 6500,
+    "foto": "img/pasta-reginette.webp"
+   },
+   {
+    "id": "s-bechamel",
+    "categoria": "salsas",
+    "nombre": "Bechamel",
+    "descripcion": "120 cc",
+    "precio": 3000
+   },
+   {
+    "id": "s-hongos",
+    "categoria": "salsas",
+    "nombre": "Bechamel de hongos",
+    "descripcion": "120 cc",
+    "precio": 10500
+   },
+   {
+    "id": "s-bolognesa",
+    "categoria": "salsas",
+    "nombre": "Bolognesa",
+    "descripcion": "120 cc",
+    "precio": 5500
+   },
+   {
+    "id": "s-manteca",
+    "categoria": "salsas",
+    "nombre": "Manteca de hierbas",
+    "descripcion": "75 cc",
+    "precio": 5500
+   },
+   {
+    "id": "s-pesto",
+    "categoria": "salsas",
+    "nombre": "Pesto de kale",
+    "descripcion": "100 cc",
+    "precio": 5500
+   },
+   {
+    "id": "s-pomarola",
+    "categoria": "salsas",
+    "nombre": "Pomarola",
+    "descripcion": "120 cc",
+    "precio": 4000
+   },
+   {
+    "id": "s-bechamel-500",
+    "categoria": "salsas",
+    "nombre": "Bechamel grande",
+    "descripcion": "500 cc",
+    "precio": 8000
+   },
+   {
+    "id": "s-bolognesa-500",
+    "categoria": "salsas",
+    "nombre": "Bolognesa grande",
+    "descripcion": "500 cc",
+    "precio": 11000
+   },
+   {
+    "id": "s-pomarola-500",
+    "categoria": "salsas",
+    "nombre": "Pomarola grande",
+    "descripcion": "500 cc",
+    "precio": 10000
+   },
+   {
+    "id": "lasagna-carne",
+    "categoria": "lasagnas",
+    "nombre": "Lasagna de carne",
+    "descripcion": "para calentar en casa",
+    "precio": 23800
+   },
+   {
+    "id": "lasagna-hongos",
+    "categoria": "lasagnas",
+    "nombre": "Lasagna de hongos",
+    "descripcion": "para calentar en casa",
+    "precio": 23800
+   },
+   {
+    "id": "canelones-ricotta",
+    "categoria": "lasagnas",
+    "nombre": "Canelones de ricotta",
+    "descripcion": "para calentar en casa",
+    "precio": 23800
+   },
+   {
+    "id": "canelones-pollo",
+    "categoria": "lasagnas",
+    "nombre": "Canelones de pollo",
+    "descripcion": "para calentar en casa",
+    "precio": 23800
+   },
+   {
+    "id": "tiramisu-llevar",
+    "categoria": "postres-llevar",
+    "nombre": "Tiramisú",
+    "descripcion": "clásico con cacao amargo",
+    "precio": 12900,
+    "foto": "img/tiramisu-480.webp"
+   },
+   {
+    "id": "flan-llevar",
+    "categoria": "postres-llevar",
+    "nombre": "Flan",
+    "descripcion": "estilo venezolano, con dulce de leche",
+    "precio": 11200,
+    "foto": "img/flan-480.webp"
+   },
+   {
+    "id": "focaccia",
+    "categoria": "t-entradas",
+    "nombre": "Focaccia",
+    "descripcion": "con manteca de hierbas",
+    "precio": 5000,
+    "foto": "img/focaccia-480.webp"
+   },
+   {
+    "id": "brioche",
+    "categoria": "t-entradas",
+    "nombre": "Brioche",
+    "descripcion": "con aceite de oliva y sardo",
+    "precio": 7000
+   },
+   {
+    "id": "vitello",
+    "categoria": "t-entradas",
+    "nombre": "Vitello tonnato",
+    "descripcion": "clásico, con mayonesa casera",
+    "precio": 13500
+   },
+   {
+    "id": "t-rellena",
+    "categoria": "t-pastas",
+    "nombre": "Pasta rellena a elección",
+    "descripcion": "Agnolotti, cappelletti, fagottini, culurgiones, florentinos o mezzelune.",
+    "precio": 21800,
+    "foto": "img/pappardelle-plato-480.webp"
+   },
+   {
+    "id": "t-simple",
+    "categoria": "t-pastas",
+    "nombre": "Pasta simple a elección",
+    "descripcion": "Bigoli, fettuccine, gnocchetti sardi, linguine, pappardelle o reginette.",
+    "precio": 19200
+   },
+   {
+    "id": "t-lasagnas",
+    "categoria": "t-pastas",
+    "nombre": "Lasagnas y canelones",
+    "descripcion": "Lasagna de carne o de hongos, canelones de ricotta o de pollo.",
+    "precio": 23800
+   },
+   {
+    "id": "sorrentino",
+    "categoria": "t-pastas",
+    "nombre": "Sorrentino",
+    "descripcion": "de bondiola, manzanas al vino y almendras",
+    "precio": null
+   },
+   {
+    "id": "milingui",
+    "categoria": "t-jueves",
+    "nombre": "Milingui",
+    "descripcion": "milanesas de pollo y linguine, con bechamel o manteca de hierbas",
+    "precio": 25000,
+    "foto": "img/milingui-480.webp"
+   },
+   {
+    "id": "fuente-rellena",
+    "categoria": "t-compartir",
+    "nombre": "Fuente de pasta rellena",
+    "descripcion": "a elección, para tres",
+    "precio": 58800
+   },
+   {
+    "id": "fuente-simple",
+    "categoria": "t-compartir",
+    "nombre": "Fuente de pasta simple",
+    "descripcion": "a elección, para tres",
+    "precio": 52000
+   },
+   {
+    "id": "fuente-lasagnas",
+    "categoria": "t-compartir",
+    "nombre": "Fuente de lasagnas y canelones",
+    "descripcion": "a elección, para tres",
+    "precio": 63900
+   },
+   {
+    "id": "menu-uno",
+    "categoria": "t-menus",
+    "nombre": "Menú para uno",
+    "descripcion": "1 plato + copa de vino o cerveza + flan o migliaccio. Incluye focaccia y agua.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "rellena",
+      "nombre": "pasta rellena",
+      "precio": 47600
+     },
+     {
+      "id": "simple",
+      "nombre": "pasta simple",
+      "precio": 44300
+     },
+     {
+      "id": "lasagnas",
+      "nombre": "lasagnas o canelones",
+      "precio": 47600
+     },
+     {
+      "id": "milingui",
+      "nombre": "milingui (jueves)",
+      "precio": 49200
+     }
+    ]
+   },
+   {
+    "id": "menu-mediodia",
+    "categoria": "t-menus",
+    "nombre": "Menú mediodía",
+    "descripcion": "1 plato + agua o Coca-Cola. Al mediodía, de miércoles a viernes.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "rellena",
+      "nombre": "pasta rellena",
+      "precio": 22400
+     },
+     {
+      "id": "simple",
+      "nombre": "pasta simple",
+      "precio": 20800
+     }
+    ]
+   },
+   {
+    "id": "tiramisu",
+    "categoria": "t-postres",
+    "nombre": "Tiramisú",
+    "descripcion": "clásico con cacao amargo",
+    "precio": 12900
+   },
+   {
+    "id": "flan",
+    "categoria": "t-postres",
+    "nombre": "Flan",
+    "descripcion": "estilo venezolano, con dulce de leche",
+    "precio": 11200
+   },
+   {
+    "id": "helado-flan",
+    "categoria": "t-postres",
+    "nombre": "Helado de flan",
+    "descripcion": "con praliné de nuez",
+    "precio": 12500
+   },
+   {
+    "id": "vino-1",
+    "categoria": "b-vinos",
+    "nombre": "Las Compuertas",
+    "descripcion": "semillón o cordisco",
+    "precio": 58200
+   },
+   {
+    "id": "vino-2",
+    "categoria": "b-vinos",
+    "nombre": "Alma Gemela",
+    "descripcion": "malvasía · mourvèdre rosé",
+    "precio": 61000
+   },
+   {
+    "id": "vino-3",
+    "categoria": "b-vinos",
+    "nombre": "Inframundo",
+    "descripcion": "cabernet franc rosé",
+    "precio": 42500
+   },
+   {
+    "id": "vino-4",
+    "categoria": "b-vinos",
+    "nombre": "Tinto del Pueblo",
+    "descripcion": "blend de tintas",
+    "precio": 37000
+   },
+   {
+    "id": "vino-5",
+    "categoria": "b-vinos",
+    "nombre": "Etiqueta Negra",
+    "descripcion": "malbec",
+    "precio": 31300
+   },
+   {
+    "id": "vino-6",
+    "categoria": "b-vinos",
+    "nombre": "Pie de Monte",
+    "descripcion": "blend de blancas o criollas",
+    "precio": 33600
+   },
+   {
+    "id": "vino-7",
+    "categoria": "b-vinos",
+    "nombre": "Bousquet Premium",
+    "descripcion": "malbec o cabernet sauvignon",
+    "precio": 26000
+   },
+   {
+    "id": "vino-8",
+    "categoria": "b-vinos",
+    "nombre": "Bousquet Premium",
+    "descripcion": "cabernet franc",
+    "precio": 29000
+   },
+   {
+    "id": "vino-9",
+    "categoria": "b-vinos",
+    "nombre": "Bousquet Reserva",
+    "descripcion": "pinot noir",
+    "precio": 29000
+   },
+   {
+    "id": "copa",
+    "categoria": "b-copa",
+    "nombre": "Domaine Bousquet orgánico",
+    "descripcion": "chardonnay, cabernet sauvignon o malbec",
+    "precio": 10500
+   },
+   {
+    "id": "corona",
+    "categoria": "b-cervezas",
+    "nombre": "Corona",
+    "descripcion": "330 cc",
+    "precio": 8500
+   },
+   {
+    "id": "stella",
+    "categoria": "b-cervezas",
+    "nombre": "Stella Artois",
+    "descripcion": "330 cc",
+    "precio": 8000
+   },
+   {
+    "id": "stella0",
+    "categoria": "b-cervezas",
+    "nombre": "Stella 0% alcohol",
+    "descripcion": "330 cc",
+    "precio": 8000
+   },
+   {
+    "id": "michelob",
+    "categoria": "b-cervezas",
+    "nombre": "Michelob sin gluten",
+    "descripcion": "275 cc",
+    "precio": 4500
+   },
+   {
+    "id": "k-menta",
+    "categoria": "b-kombuchas",
+    "nombre": "Menta y lemongrass",
+    "descripcion": "cítrico y revitalizante",
+    "precio": 7500
+   },
+   {
+    "id": "k-hibiscus",
+    "categoria": "b-kombuchas",
+    "nombre": "Hibiscus",
+    "descripcion": "afrutado y dulce",
+    "precio": 7500
+   },
+   {
+    "id": "k-maracuya",
+    "categoria": "b-kombuchas",
+    "nombre": "Maracuyá",
+    "descripcion": "tropical y ácido",
+    "precio": 7500
+   },
+   {
+    "id": "k-limon",
+    "categoria": "b-kombuchas",
+    "nombre": "Limón y jengibre",
+    "descripcion": "especiado y fresco",
+    "precio": 7500
+   },
+   {
+    "id": "k-lavanda",
+    "categoria": "b-kombuchas",
+    "nombre": "Lavanda y manzanilla",
+    "descripcion": "aromático y único",
+    "precio": 7500
+   },
+   {
+    "id": "agua",
+    "categoria": "b-aguas",
+    "nombre": "Agua AQA",
+    "descripcion": "botella refilable, con o sin gas",
+    "precio": 2000
+   },
+   {
+    "id": "coca",
+    "categoria": "b-aguas",
+    "nombre": "Coca-Cola",
+    "descripcion": "botella de vidrio 350 ml, común o zero",
+    "precio": 4500
+   }
+  ]
+ },
+ "cartaQR": {
+  "textos": {
+   "kicker": "O'Higgins 3444 · Núñez",
+   "titulo": "La carta de SOMA",
+   "sub": "Mostrador y trattoria",
+   "pie": "Pasta hecha a mano. Con las dos."
+  }
+ },
+ "textos": {
+  "tuPedido": "Tu encargo",
+  "verPedido": "Ver encargo",
+  "carritoVacio": "Todavía no elegiste ninguna pasta."
+ }
+}
