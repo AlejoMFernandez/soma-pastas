@@ -259,3 +259,5 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 @keyframes seguro-scroll{to{overflow:visible}}
 .con-intro .heroA__manos,.con-intro .heroA__marca svg,.con-intro .heroA .rv{animation:seguro-ve .3s 5.2s forwards}
 .con-intro body{animation:seguro-scroll 0s 5.2s forwards}
+.heroA__acc .etq,.heroA__acc .subr{white-space:nowrap}
+@media (max-width:390px){.heroA__acc .etq--grande{padding:12px 16px;font-size:14px}.heroA__acc .subr{font-size:15px;padding:0 6px}}
