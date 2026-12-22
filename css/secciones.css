@@ -251,3 +251,5 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
   .heroA__frase{font-size:22px}
   .heroA__pie{gap:10px}
 }
+.mapa{position:relative}
+.mapa>.kit-mapa{position:absolute;inset:0;width:100%;height:100%}
