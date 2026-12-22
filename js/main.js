@@ -36,7 +36,7 @@ function cerrarIntro() {
   const celu = innerWidth < 768, t0 = 0, minimo = celu ? 1350 : 1800;
   const platoListo = () => { const i = $('.heroA__plato img'); return (i.decode ? i.decode() : Promise.resolve()).catch(() => {}); };
   Promise.race([Promise.all([document.fonts.ready, platoListo()]), new Promise(r => setTimeout(r, celu ? 1450 : 2100))])
-    .then(() => setTimeout(() => requestAnimationFrame(cerrarIntro), Math.max(0, minimo - (performance.now() - t0))));
+    .then(() => setTimeout(cerrarIntro, Math.max(0, minimo - (performance.now() - t0))));
 }
 
 /* el plato gira y cambia; la nota se reescribe */

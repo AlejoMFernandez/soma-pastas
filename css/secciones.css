@@ -253,3 +253,9 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 }
 .mapa{position:relative}
 .mapa>.kit-mapa{position:absolute;inset:0;width:100%;height:100%}
+
+/* seguro: si el JS no llega, a los 5 s todo se ve y se puede scrollear */
+@keyframes seguro-ve{to{opacity:1}}
+@keyframes seguro-scroll{to{overflow:visible}}
+.con-intro .heroA__manos,.con-intro .heroA__marca svg,.con-intro .heroA .rv{animation:seguro-ve .3s 5.2s forwards}
+.con-intro body{animation:seguro-scroll 0s 5.2s forwards}
